@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORA Infrastructure | Bespoke Villa Design &amp; Development</title>
+  <meta name="description" content="ORA Infrastructure LLP designs and develops responsible, architect-led villas across cities with utmost client satisfaction and enduring quality.">
+
+  <!-- Custom ORA Infrastructure Favicons -->
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon.png">
+  <link rel="apple-touch-icon" href="assets/brand/favicon.png">
+  <meta name="theme-color" content="#00205E">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       TOP NAVIGATION HEADER (STRICT TOP-TO-BOTTOM ORDER)
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container">
+      <div class="nav-row">
+        <a href="#home" class="brand-logo" aria-label="ORA Infrastructure LLP Home">
+          <img src="assets/brand/logo-primary-cream.svg" alt="ORA Infrastructure LLP">
+        </a>
+
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li class="nav-item-dropdown" id="aboutNavDropdown">
+              <a href="#about" class="nav-dropdown-trigger">
+                About
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+              </a>
+              <ul class="nav-dropdown-menu" aria-label="About ORA Infrastructure">
+                <li><a href="#about" data-about-target="story">The ORA Story</a></li>
+                <li><a href="#about" data-about-target="team">Team ORA</a></li>
+                <li><a href="#about" data-about-target="leadership">Leadership</a></li>
+                <li><a href="#about" data-about-target="testimonials">Testimonials</a></li>
+                <li><a href="#about" data-about-target="careers">Careers</a></li>
+              </ul>
+            </li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Villas</a></li>
+            <li><a href="#upcoming">Upcoming</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#insights">Insights</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="btn btn--outline-light nav-cta" data-open-contact>
+            Get In Touch
+          </button>
+          <button type="button" class="nav-more-btn" id="menuToggleBtn" aria-label="Open menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="6" cy="12" r="1.75"/>
+              <circle cx="12" cy="12" r="1.75"/>
+              <circle cx="18" cy="12" r="1.75"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button type="button" class="modal-close" id="menuCloseBtn" aria-label="Close menu">&times;</button>
+    <a href="#home" data-mobile-link>Home</a>
+    <a href="#about" data-mobile-link data-about-target="story">About</a>
+    <div class="mobile-sublinks">
+      <a href="#about" data-mobile-link data-about-target="story">The ORA Story</a>
+      <a href="#about" data-mobile-link data-about-target="team">Team ORA</a>
+      <a href="#about" data-mobile-link data-about-target="leadership">Leadership</a>
+      <a href="#about" data-mobile-link data-about-target="testimonials">Testimonials</a>
+      <a href="#about" data-mobile-link data-about-target="careers">Careers</a>
+    </div>
+    <a href="#services" data-mobile-link>Services</a>
+    <a href="#projects" data-mobile-link>Villas</a>
+    <a href="#upcoming" data-mobile-link>Upcoming</a>
+    <a href="#process" data-mobile-link>Process</a>
+    <a href="#insights" data-mobile-link>Insights</a>
+    <a href="#contact" data-mobile-link>Contact</a>
+    <button type="button" class="btn btn--cream" data-open-contact style="margin-top: 12px;">
+      Start Your Villa
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </aside>
+
+  <main>
+    <!-- =========================================================
+         1. HERO SECTION WITH AUTOMATIC VILLA SLIDESHOW
+         ========================================================= -->
+    <section class="hero-wrapper" id="home">
+      <div class="hero" id="heroSlideshow">
+        <!-- Automatic Slideshow Background Images -->
+        <div class="hero-slides" aria-hidden="true">
+          <div class="hero-slide is-active"
+               data-caption="01 / 03 · Contemporary Courtyard Villas"
+               style="background-image: url('assets/images/hero-1.jpg');"></div>
+          <div class="hero-slide"
+               data-caption="02 / 03 · Tropical Modern Pool Villas"
+               style="background-image: url('assets/images/hero-2.jpg');"></div>
+          <div class="hero-slide"
+               data-caption="03 / 03 · Multi-City Villa Enclaves"
+               style="background-image: url('assets/images/hero-3.jpg');"></div>
+        </div>
+
+        <div class="hero-overlay"></div>
+        <div class="hero-grid-lines"></div>
+
+        <div class="container">
+          <div class="hero-content">
+            <span class="hero-eyebrow">Bespoke Villa Design &amp; Development</span>
+            <h1 class="hero-title">
+              We Craft <span class="accent">Timeless Villas.</span><br>
+              Built Around You.
+            </h1>
+            <p class="hero-desc">
+              From custom architectural concept to turnkey handover, ORA Infrastructure designs and develops responsible, enduring villas tailored to families across Kerala and major cities.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn--cream">
+                Explore Our Villas
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18l6-6-6-6"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slideshow Indicator & Controls -->
+        <div class="slideshow-controls" aria-label="Hero slideshow controls">
+          <span class="slide-caption" id="slideCaption">01 / 03 · Contemporary Courtyard Villas</span>
+          <div class="slide-dots" role="tablist" aria-label="Choose slide">
+            <button type="button" class="slide-dot is-active" data-slide="0" aria-label="Slide 1"></button>
+            <button type="button" class="slide-dot" data-slide="1" aria-label="Slide 2"></button>
+            <button type="button" class="slide-dot" data-slide="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="slide-arrows">
+            <button type="button" class="slide-arrow" id="prevSlide" aria-label="Previous slide">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="slide-arrow" id="nextSlide" aria-label="Next slide">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overlapping Villa Value Highlights Bar -->
+      <div class="stats-overlap">
+        <div class="container">
+          <div class="stats-card">
+            <div class="stat-item">
+              <svg class="stat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M12 22c0-7 5.4-12 12-12s12 5 12 12c0 8-12 18-12 18S12 30 12 22z"/>
+                <circle cx="24" cy="21" r="4"/>
+              </svg>
+              <div>
+                <div class="stat-value">10+</div>
+                <div class="stat-label">Cities Across India</div>
+              </div>
+            </div>
+
+            <div class="stat-item">
+              <svg class="stat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M8 23L24 10l16 13"/>
+                <path d="M12 20v18h24V20"/>
+                <path d="M20 38V27h8v11"/>
+              </svg>
+              <div>
+                <div class="stat-value">40+</div>
+                <div class="stat-label">Bespoke Villa Designs</div>
+              </div>
+            </div>
+
+            <div class="stat-item">
+              <svg class="stat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+                <circle cx="24" cy="24" r="14"/>
+                <path d="M18 24l4 4 8-8"/>
+              </svg>
+              <div>
+                <div class="stat-value">100%</div>
+                <div class="stat-label">Client Satisfaction Focus</div>
+              </div>
+            </div>
+
+            <div class="stat-item">
+              <svg class="stat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M24 8l13 5v10c0 9-5.6 15.6-13 18-7.4-2.4-13-9-13-18V13l13-5z"/>
+                <path d="M19 23l3.5 3.5L29 20"/>
+              </svg>
+              <div>
+                <div class="stat-value">10 Yr</div>
+                <div class="stat-label">Structural Care</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. ABOUT ORA INFRASTRUCTURE (LIGHT OFF-WHITE YELLOW)
+         ========================================================= -->
+    <section class="section-light about-section" id="about">
+      <div class="container">
+        <div class="split-layout">
+          <div class="split-sidebar">
+            <span class="eyebrow eyebrow--imperial">About ORA Infrastructure</span>
+            <h2 class="section-heading section-heading--dark">
+              Responsible Villas. Built for Utmost Satisfaction.
+            </h2>
+            <a href="#services" class="btn btn--outline-dark">
+              Explore Our Craft
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </a>
+          </div>
+
+          <div class="about-content">
+            <p class="about-lead">
+              ORA Infrastructure LLP is a fresh, design-led villa development firm dedicated to crafting responsible, timeless homes across India’s emerging and metropolitan cities.
+            </p>
+
+            <div class="about-text-grid">
+              <p class="about-copy">
+                We believe building a villa should be an inspiring, worry-free milestone. Our architects, structural engineers, and site specialists combine climate-smart planning, Vastu harmony, and certified materials so every villa feels naturally bright, airy, and structurally sound for generations.
+              </p>
+              <p class="about-copy">
+                What truly sets ORA Infrastructure apart is our commitment to utmost client satisfaction. With transparent budgets, milestone-driven reporting, and bespoke finishing tailored to your family’s lifestyle, we earn lasting trust on every plot we transform.
+              </p>
+            </div>
+
+            <div class="about-pillars">
+              <div class="pillar-card">
+                <svg class="pillar-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M18 4l12 5v9c0 8-5 13.5-12 15C11 31.5 6 26 6 18V9l12-5z"/>
+                  <path d="M13 18l3.5 3.5L23 14"/>
+                </svg>
+                <h3 class="pillar-title">Responsible Building</h3>
+                <p class="pillar-desc">
+                  Eco-conscious layouts, rainwater harvesting, thermal comfort, and certified structural quality in every build.
+                </p>
+              </div>
+
+              <div class="pillar-card">
+                <svg class="pillar-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="18" cy="14" r="6"/>
+                  <path d="M7 31c0-5.5 4.9-10 11-10s11 4.5 11 10"/>
+                  <path d="M27 9l2 2 4-4"/>
+                </svg>
+                <h3 class="pillar-title">Utmost Client Satisfaction</h3>
+                <p class="pillar-desc">
+                  Dedicated personal guidance, clear stage-by-stage pricing, and bespoke customization around your needs.
+                </p>
+              </div>
+
+              <div class="pillar-card">
+                <svg class="pillar-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="18" cy="18" r="13"/>
+                  <path d="M5 18h26M18 5a18 18 0 0 1 0 26M18 5a18 18 0 0 0 0 26"/>
+                </svg>
+                <h3 class="pillar-title">Multi-City Presence</h3>
+                <p class="pillar-desc">
+                  Delivering consistent architectural excellence and turnkey villa communities across Kerala and major Indian cities.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 7-Tab About ORA Explorer -->
+        <div class="about-explorer" id="aboutExplorer">
+          <div class="about-tabs-bar" role="tablist" aria-label="About ORA Infrastructure Sections">
+            <button type="button" class="about-tab-btn is-active" data-about-tab="story" role="tab" aria-selected="true">The ORA Story</button>
+            <button type="button" class="about-tab-btn" data-about-tab="team" role="tab" aria-selected="false">Team ORA</button>
+            <button type="button" class="about-tab-btn" data-about-tab="leadership" role="tab" aria-selected="false">Leadership</button>
+            <button type="button" class="about-tab-btn" data-about-tab="testimonials" role="tab" aria-selected="false">Testimonials</button>
+            <button type="button" class="about-tab-btn" data-about-tab="careers" role="tab" aria-selected="false">Careers</button>
+          </div>
+
+          <!-- 1. The ORA Story -->
+          <div class="about-panel is-active" data-about-panel="story">
+            <div class="about-panel-header">
+              <div>
+                <span class="about-card-kicker">Origin &amp; Purpose</span>
+                <h3 class="about-panel-title">The ORA Story — Redefining Modern Villa Living</h3>
+              </div>
+              <button type="button" class="btn btn--abyss" data-open-contact>
+                Discuss Your Villa
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+            <p class="about-panel-sub">
+              Founded in Kannur, Kerala, ORA Infrastructure LLP was created with a clear purpose: to give modern families architectural-grade villas without construction stress, cost surprises, or compromised structural quality. As a new-generation villa design and development firm expanding across cities, we pair boutique design attention with disciplined engineering execution.
+            </p>
+            <div class="about-cards-2">
+              <div class="about-info-card">
+                <span class="about-card-kicker">Our Vision</span>
+                <h4 class="about-card-heading">Spaces Designed to Perform for Generations</h4>
+                <p class="about-card-text">
+                  To become the most trusted multi-city villa brand in South India — known for responsible engineering, timeless aesthetics, and homes that naturally stay cool, bright, and enduring.
+                </p>
+              </div>
+              <div class="about-info-card">
+                <span class="about-card-kicker">Our Mission</span>
+                <h4 class="about-card-heading">Transparency, Craftsmanship &amp; Client Trust</h4>
+                <p class="about-card-text">
+                  Every villa starts by listening deeply to the family who will live inside it. We combine Vastu harmony, certified material testing, and milestone clarity so every handover brings complete peace of mind.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Team ORA -->
+          <div class="about-panel" data-about-panel="team">
+            <div class="about-panel-header">
+              <div>
+                <span class="about-card-kicker">Multidisciplinary Studio</span>
+                <h3 class="about-panel-title">Team ORA — Architects, Engineers &amp; Craftspeople</h3>
+              </div>
+            </div>
+            <p class="about-panel-sub">
+              Behind every ORA villa is an integrated team working under one roof—eliminating the friction between separate designers, structural consultants, and site contractors.
+            </p>
+            <div class="about-cards-3">
+              <div class="about-info-card">
+                <span class="about-card-kicker">Design Studio</span>
+                <h4 class="about-card-heading">Architectural &amp; Spatial Designers</h4>
+                <p class="about-card-text">
+                  Crafting bespoke floor plans, sun-path studies, Vastu layouts, and photorealistic 3D walkthroughs tailored to each city’s climate.
+                </p>
+              </div>
+              <div class="about-info-card">
+                <span class="about-card-kicker">Engineering Cell</span>
+                <h4 class="about-card-heading">Civil, Structural &amp; MEP Specialists</h4>
+                <p class="about-card-text">
+                  Soil-tested foundation engineering, earthquake-resilient RCC framing, concealed waterproofing, and clean electrical &amp; plumbing grids.
+                </p>
+              </div>
+              <div class="about-info-card">
+                <span class="about-card-kicker">Execution &amp; Care</span>
+                <h4 class="about-card-heading">Site Supervisors &amp; Interior Curators</h4>
+                <p class="about-card-text">
+                  Dedicated site engineers conducting 40+ quality checkpoints per villa, paired with bespoke joinery, stone, and landscape execution.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Leadership -->
+          <div class="about-panel" data-about-panel="leadership">
+            <div class="about-panel-header">
+              <div>
+                <span class="about-card-kicker">Stewardship &amp; Values</span>
+                <h3 class="about-panel-title">Leadership Driven by Accountability</h3>
+              </div>
+            </div>
+            <p class="about-panel-sub">
+              Headquartered at KK Plaza, Peravoor (Kannur, Kerala), ORA Infrastructure’s leadership stays closely involved from initial plot feasibility to final key handover—ensuring every commitment made on paper is honored on site.
+            </p>
+            <div class="about-cards-3">
+              <div class="about-info-card">
+                <span class="about-card-kicker">Pillar 01</span>
+                <h4 class="about-card-heading">Founder-Led Design Reviews</h4>
+                <p class="about-card-text">
+                  Every custom villa blueprint and gated enclave masterplan undergoes direct leadership review for proportion, light, and livability.
+                </p>
+              </div>
+              <div class="about-info-card">
+                <span class="about-card-kicker">Pillar 02</span>
+                <h4 class="about-card-heading">Zero-Compromise Materials</h4>
+                <p class="about-card-text">
+                  Direct partnerships with Tier-1 steel, cement, glazing, and sanitary brands—verified with batch test certificates on site.
+                </p>
+              </div>
+              <div class="about-info-card">
+                <span class="about-card-kicker">Pillar 03</span>
+                <h4 class="about-card-heading">Ethical Multi-City Growth</h4>
+                <p class="about-card-text">
+                  Expanding thoughtfully across Kerala, Karnataka, and Tamil Nadu with local site teams backed by centralized engineering standards.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Testimonials -->
+          <div class="about-panel" data-about-panel="testimonials">
+            <div class="about-panel-header">
+              <div>
+                <span class="about-card-kicker">Homeowner Stories</span>
+                <h3 class="about-panel-title">Testimonials — Built on Client Satisfaction</h3>
+              </div>
+            </div>
+            <p class="about-panel-sub">
+              Nothing reflects ORA Infrastructure’s dedication better than the trust of families and plot owners who partnered with us to craft their dream residences.
+            </p>
+            <div class="about-cards-3">
+              <div class="about-info-card">
+                <div class="quote-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <h4 class="about-card-heading">“Weekly clarity &amp; zero stress.”</h4>
+                <p class="about-card-text">
+                  “Living abroad while building in Kannur felt daunting until ORA took over. Their 3D previews, photo updates, and attention to courtyard ventilation gave us a home beyond our expectations.”
+                </p>
+                <span class="about-card-kicker" style="margin-top:auto;">Arjun &amp; Meera Nair · Kannur</span>
+              </div>
+              <div class="about-info-card">
+                <div class="quote-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <h4 class="about-card-heading">“Responsible design in every corner.”</h4>
+                <p class="about-card-text">
+                  “ORA balanced Vastu principles with ultra-clean modern lines. Even in peak summer, our living room stays remarkably cool thanks to their cross-ventilation and overhang detailing.”
+                </p>
+                <span class="about-card-kicker" style="margin-top:auto;">Dr. Vivek Menon · Kochi</span>
+              </div>
+              <div class="about-info-card">
+                <div class="quote-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <h4 class="about-card-heading">“Transparent pricing &amp; finish.”</h4>
+                <p class="about-card-text">
+                  “Every material specification was documented upfront and delivered cleanly. Their site team’s discipline and post-handover support truly set ORA apart in the villa market.”
+                </p>
+                <span class="about-card-kicker" style="margin-top:auto;">Karthik &amp; Sneha Rao · Bengaluru</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Careers -->
+          <div class="about-panel" data-about-panel="careers">
+            <div class="about-panel-header">
+              <div>
+                <span class="about-card-kicker">Join Our Studio</span>
+                <h3 class="about-panel-title">Careers at ORA Infrastructure</h3>
+              </div>
+              <a href="mailto:info@ora-infra.com?subject=Career%20Application%20-%20ORA%20Infrastructure" class="btn btn--abyss">
+                Send Portfolio to info@ora-infra.com
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+              </a>
+            </div>
+            <p class="about-panel-sub">
+              We are a growing, design-forward villa developer building across multiple cities. If you care deeply about clean geometry, structural honesty, and client delight, we would love to meet you.
+            </p>
+            <div class="career-list">
+              <div class="career-row">
+                <div>
+                  <div class="about-card-heading">Senior Residential Architect</div>
+                  <div class="about-card-text">Kannur / Kochi &middot; 3+ Years Experience &middot; Villa Concept, BIM &amp; Vastu Spatial Planning</div>
+                </div>
+                <a href="mailto:info@ora-infra.com?subject=Application:%20Senior%20Residential%20Architect" class="btn btn--outline-dark" style="padding:9px 14px;">Apply Now</a>
+              </div>
+              <div class="career-row">
+                <div>
+                  <div class="about-card-heading">Site Civil &amp; Quality Engineer</div>
+                  <div class="about-card-text">Peravoor / Multi-City Sites &middot; 2+ Years Experience &middot; RCC QA/QC &amp; Finishing Supervision</div>
+                </div>
+                <a href="mailto:info@ora-infra.com?subject=Application:%20Site%20Civil%20Engineer" class="btn btn--outline-dark" style="padding:9px 14px;">Apply Now</a>
+              </div>
+              <div class="career-row">
+                <div>
+                  <div class="about-card-heading">3D Architectural Visualizer &amp; Interior Lead</div>
+                  <div class="about-card-text">Kannur Studio / Hybrid &middot; Lumion / D5 / V-Ray &middot; Luxury Villa Exteriors &amp; Interiors</div>
+                </div>
+                <a href="mailto:info@ora-infra.com?subject=Application:%203D%20Architectural%20Visualizer" class="btn btn--outline-dark" style="padding:9px 14px;">Apply Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. OUR SERVICES SECTION (DARK ABYSS — VILLA FOCUSED)
+         ========================================================= -->
+    <section class="section-dark services-section" id="services">
+      <div class="container">
+        <div class="split-layout">
+          <div class="split-sidebar">
+            <span class="eyebrow eyebrow--cream">Our Services</span>
+            <h2 class="section-heading section-heading--light">
+              End-to-End Villa Solutions
+            </h2>
+            <p class="sidebar-copy">
+              Dedicated architectural design and villa development expertise tailored for individual plots and gated residential enclaves across cities.
+            </p>
+            <button type="button" class="btn btn--outline-light" data-open-contact>
+              Explore Services
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+
+          <div class="services-grid">
+            <div class="service-card">
+              <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M24 8v6M24 14l-11 26M24 14l11 26"/>
+                <path d="M16 29h16"/>
+                <circle cx="24" cy="14" r="3"/>
+              </svg>
+              <h3 class="service-title">Villa Architecture</h3>
+              <p class="service-desc">
+                Concept-driven villa plans blending Vastu harmony, daylight, and modern form.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M8 22L24 9l16 13"/>
+                <path d="M12 19v19h24V19"/>
+                <path d="M20 38V27h8v11"/>
+              </svg>
+              <h3 class="service-title">Custom Villa Construction</h3>
+              <p class="service-desc">
+                Bespoke independent homes built on your plot with precision craftsmanship.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M6 38h36"/>
+                <path d="M9 38V23l9-7 9 7v15"/>
+                <path d="M27 38V25l7-5 7 5v13"/>
+                <path d="M15 38v-8h6v8"/>
+              </svg>
+              <h3 class="service-title">Villa Communities</h3>
+              <p class="service-desc">
+                Thoughtfully master-planned gated villa enclaves developed across growing cities.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+                <rect x="10" y="12" width="28" height="20" rx="2"/>
+                <path d="M10 26h28M16 32v6M32 32v6"/>
+                <path d="M18 18h12"/>
+              </svg>
+              <h3 class="service-title">Interiors &amp; Landscapes</h3>
+              <p class="service-desc">
+                Warm bespoke villa interiors, courtyards, and gardens tailored to your lifestyle.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+                <circle cx="19" cy="21" r="7"/>
+                <path d="M25 21h15v5M35 21v4"/>
+                <path d="M12 36h24"/>
+              </svg>
+              <h3 class="service-title">Turnkey Villa Handover</h3>
+              <p class="service-desc">
+                Complete villa delivery from approvals and site works to ready-to-move keys.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. FEATURED VILLAS SECTION (LIGHT OFF-WHITE YELLOW)
+         ========================================================= -->
+    <section class="section-light projects-section" id="projects">
+      <div class="container">
+        <div class="split-layout">
+          <div class="split-sidebar">
+            <span class="eyebrow eyebrow--imperial">Featured Villas</span>
+            <h2 class="section-heading section-heading--dark">
+              Villas That Define Excellence
+            </h2>
+            <button type="button" class="btn btn--outline-dark" data-open-contact>
+              View All Villas
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+
+          <div class="projects-bento">
+            <!-- Card 1: Tall Left -->
+            <article class="project-card project-card--tall-left"
+                     data-project="Horizon Courtyard Villa"
+                     data-location="Kannur, Kerala"
+                     data-detail="A 4,200 sq.ft. cantilevered modern villa featuring natural cross-ventilation, double-height living spaces, and a tranquil courtyard reflecting pool.">
+              <img src="assets/images/project-1.jpg" alt="Horizon Courtyard Villa">
+              <div class="project-meta">
+                <div>
+                  <h3 class="project-title">Horizon Courtyard Villa</h3>
+                  <p class="project-location">Kannur, Kerala</p>
+                </div>
+                <span class="circle-arrow" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+            </article>
+
+            <!-- Card 2: Top Middle -->
+            <article class="project-card project-card--top-mid"
+                     data-project="Solstice Pool Villa"
+                     data-location="Kochi, Kerala"
+                     data-detail="Contemporary waterfront luxury residence engineered with climate-responsive louvers, panoramic sliding glass, and private poolside decks.">
+              <img src="assets/images/project-2.jpg" alt="Solstice Pool Villa">
+              <div class="project-meta">
+                <div>
+                  <h3 class="project-title">Solstice Pool Villa</h3>
+                  <p class="project-location">Kochi, Kerala</p>
+                </div>
+                <span class="circle-arrow" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+            </article>
+
+            <!-- Card 3: Bottom Middle -->
+            <article class="project-card project-card--bot-mid"
+                     data-project="Edgewood Concrete Villa"
+                     data-location="Bengaluru, Karnataka"
+                     data-detail="Minimalist urban villa crafted with exposed architectural concrete, private garden terraces, and smart home automation throughout.">
+              <img src="assets/images/project-3.jpg" alt="Edgewood Concrete Villa">
+              <div class="project-meta">
+                <div>
+                  <h3 class="project-title">Edgewood Villa</h3>
+                  <p class="project-location">Bengaluru, KA</p>
+                </div>
+                <span class="circle-arrow" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+            </article>
+
+            <!-- Card 4: Tall Right -->
+            <article class="project-card project-card--tall-right"
+                     data-project="Veranda Estate Residences"
+                     data-location="Coimbatore, Tamil Nadu"
+                     data-detail="A curated enclave of multi-story designer villas combining stone-textured facades, sunlit balconies, and serene landscaped avenues.">
+              <img src="assets/images/project-4.jpg" alt="Veranda Estate Residences">
+              <div class="project-meta">
+                <div>
+                  <h3 class="project-title">Veranda Estate Villas</h3>
+                  <p class="project-location">Coimbatore, TN</p>
+                </div>
+                <span class="circle-arrow" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. UPCOMING VILLA PROJECTS (5-CARD SHOWCASE)
+         ========================================================= -->
+    <section class="section-dark upcoming-section" id="upcoming">
+      <div class="container">
+        <div class="upcoming-header">
+          <div>
+            <span class="eyebrow eyebrow--cream">Upcoming Developments</span>
+            <h2 class="section-heading section-heading--light">
+              Future Villa Landmarks Across Cities
+            </h2>
+          </div>
+          <p class="upcoming-sub">
+            Explore our upcoming signature villa enclaves across Kerala, Karnataka, and Tamil Nadu. Select any project below to open its full specifications, sq.ft. plans, features, and amenities.
+          </p>
+        </div>
+
+        <div class="upcoming-grid">
+          <!-- Upcoming Project 1 -->
+          <article class="upcoming-card" data-upcoming-id="palm-grove">
+            <div class="upcoming-media">
+              <img src="assets/images/upcoming-1.jpg" alt="ORA Palm Grove Enclave">
+              <div class="upcoming-badges">
+                <span class="status-pill">Pre-Launch</span>
+                <span class="sqft-pill">2,850 – 3,600 Sq.Ft.</span>
+              </div>
+            </div>
+            <div class="upcoming-body">
+              <div class="upcoming-loc">Kannur, Kerala</div>
+              <h3 class="upcoming-title">ORA Palm Grove Enclave</h3>
+              <p class="upcoming-desc">
+                A gated enclave of 18 tropical-modern courtyard villas featuring stone-paved avenues, shaded verandas, and solar-ready roofs.
+              </p>
+              <div class="upcoming-highlights">
+                <span class="highlight-chip">Vastu Compliant</span>
+                <span class="highlight-chip">Private Courtyard</span>
+                <span class="highlight-chip">Clubhouse</span>
+              </div>
+              <div class="upcoming-footer">
+                <span class="upcoming-config">3 &amp; 4 BHK Villas</span>
+                <button type="button" class="btn btn--outline-light" data-view-upcoming="palm-grove" style="padding: 9px 14px;">
+                  View Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Upcoming Project 2 -->
+          <article class="upcoming-card" data-upcoming-id="mist-ridge">
+            <div class="upcoming-media">
+              <img src="assets/images/upcoming-2.jpg" alt="ORA Mist Ridge Villas">
+              <div class="upcoming-badges">
+                <span class="status-pill">Launching Q1 2027</span>
+                <span class="sqft-pill">3,200 – 4,400 Sq.Ft.</span>
+              </div>
+            </div>
+            <div class="upcoming-body">
+              <div class="upcoming-loc">Wayanad, Kerala</div>
+              <h3 class="upcoming-title">ORA Mist Ridge Villas</h3>
+              <p class="upcoming-desc">
+                Elevated stone-and-glass hillside villas crafted with cantilevered viewing decks, infinity plunge pools, and mist-valley panoramas.
+              </p>
+              <div class="upcoming-highlights">
+                <span class="highlight-chip">Cantilevered Deck</span>
+                <span class="highlight-chip">Infinity Plunge Pool</span>
+                <span class="highlight-chip">EV Ready</span>
+              </div>
+              <div class="upcoming-footer">
+                <span class="upcoming-config">4 BHK Hill Villas</span>
+                <button type="button" class="btn btn--outline-light" data-view-upcoming="mist-ridge" style="padding: 9px 14px;">
+                  View Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Upcoming Project 3 -->
+          <article class="upcoming-card" data-upcoming-id="marina-courtyards">
+            <div class="upcoming-media">
+              <img src="assets/images/hero-2.jpg" alt="ORA Marina Courtyards">
+              <div class="upcoming-badges">
+                <span class="status-pill">Booking Open</span>
+                <span class="sqft-pill">3,450 – 4,800 Sq.Ft.</span>
+              </div>
+            </div>
+            <div class="upcoming-body">
+              <div class="upcoming-loc">Kochi, Kerala</div>
+              <h3 class="upcoming-title">ORA Marina Courtyards</h3>
+              <p class="upcoming-desc">
+                Waterfront luxury residences built with deep-piled coastal foundations, teak timber soffits, and private lap pools.
+              </p>
+              <div class="upcoming-highlights">
+                <span class="highlight-chip">Private Lap Pool</span>
+                <span class="highlight-chip">Smart Automation</span>
+                <span class="highlight-chip">Waterfront Deck</span>
+              </div>
+              <div class="upcoming-footer">
+                <span class="upcoming-config">4 &amp; 5 BHK Pool Villas</span>
+                <button type="button" class="btn btn--outline-light" data-view-upcoming="marina-courtyards" style="padding: 9px 14px;">
+                  View Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Upcoming Project 4 -->
+          <article class="upcoming-card" data-upcoming-id="banyan-terraces">
+            <div class="upcoming-media">
+              <img src="assets/images/hero-1.jpg" alt="ORA Banyan Terraces">
+              <div class="upcoming-badges">
+                <span class="status-pill">Phase I Upcoming</span>
+                <span class="sqft-pill">2,900 – 3,850 Sq.Ft.</span>
+              </div>
+            </div>
+            <div class="upcoming-body">
+              <div class="upcoming-loc">Bengaluru, Karnataka</div>
+              <h3 class="upcoming-title">ORA Banyan Terraces</h3>
+              <p class="upcoming-desc">
+                Contemporary urban courtyard villas designed around mature canopy trees with double-height foyers, skylight atriums, and dedicated home office suites.
+              </p>
+              <div class="upcoming-highlights">
+                <span class="highlight-chip">Skylight Atrium</span>
+                <span class="highlight-chip">Home Office Suite</span>
+                <span class="highlight-chip">Rainwater Harvesting</span>
+              </div>
+              <div class="upcoming-footer">
+                <span class="upcoming-config">3 &amp; 4 BHK Urban Villas</span>
+                <button type="button" class="btn btn--outline-light" data-view-upcoming="banyan-terraces" style="padding: 9px 14px;">
+                  View Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Upcoming Project 5 -->
+          <article class="upcoming-card" data-upcoming-id="serene-greens">
+            <div class="upcoming-media">
+              <img src="assets/images/hero-3.jpg" alt="ORA Serene Greens">
+              <div class="upcoming-badges">
+                <span class="status-pill">Concept Launch</span>
+                <span class="sqft-pill">2,400 – 3,300 Sq.Ft.</span>
+              </div>
+            </div>
+            <div class="upcoming-body">
+              <div class="upcoming-loc">Coimbatore, Tamil Nadu</div>
+              <h3 class="upcoming-title">ORA Serene Greens</h3>
+              <p class="upcoming-desc">
+                Warm limestone and architectural concrete family villas offering expansive private lawns, cross-ventilated living halls, and community wellness trails.
+              </p>
+              <div class="upcoming-highlights">
+                <span class="highlight-chip">Private Lawn</span>
+                <span class="highlight-chip">Wellness Trail</span>
+                <span class="highlight-chip">24/7 Gated Security</span>
+              </div>
+              <div class="upcoming-footer">
+                <span class="upcoming-config">3 &amp; 4 BHK Garden Villas</span>
+                <button type="button" class="btn btn--outline-light" data-view-upcoming="serene-greens" style="padding: 9px 14px;">
+                  View Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         DEDICATED SINGLE-PROJECT DETAIL SECTION (EXPANDS ON CLICK)
+         ========================================================= -->
+    <section class="project-detail-section" id="projectDetailSection" aria-hidden="true">
+      <div class="container">
+        <div class="detail-topbar">
+          <div class="detail-tabs" id="detailTabs" role="tablist" aria-label="Switch upcoming villa project">
+            <button type="button" class="detail-tab" data-detail-tab="palm-grove">01 · Palm Grove</button>
+            <button type="button" class="detail-tab" data-detail-tab="mist-ridge">02 · Mist Ridge</button>
+            <button type="button" class="detail-tab" data-detail-tab="marina-courtyards">03 · Marina Courtyards</button>
+            <button type="button" class="detail-tab" data-detail-tab="banyan-terraces">04 · Banyan Terraces</button>
+            <button type="button" class="detail-tab" data-detail-tab="serene-greens">05 · Serene Greens</button>
+          </div>
+          <button type="button" class="btn btn--outline-dark" id="closeDetailSection" style="padding: 9px 16px;">
+            Close Details &times;
+          </button>
+        </div>
+
+        <div class="detail-grid">
+          <div>
+            <div class="detail-media-wrap">
+              <img id="detailImage" src="assets/images/upcoming-1.jpg" alt="Upcoming Villa Project">
+            </div>
+
+            <div class="detail-specs-grid">
+              <div class="spec-box">
+                <div class="spec-label">Built-Up Area</div>
+                <div class="spec-value" id="specSqft">2,850 – 3,600 Sq.Ft.</div>
+              </div>
+              <div class="spec-box">
+                <div class="spec-label">Plot Size</div>
+                <div class="spec-value" id="specPlot">7 – 10 Cents</div>
+              </div>
+              <div class="spec-box">
+                <div class="spec-label">Configuration</div>
+                <div class="spec-value" id="specConfig">3 &amp; 4 BHK</div>
+              </div>
+              <div class="spec-box">
+                <div class="spec-label">Total Villas</div>
+                <div class="spec-value" id="specUnits">18 Residences</div>
+              </div>
+              <div class="spec-box">
+                <div class="spec-label">Target Handover</div>
+                <div class="spec-value" id="specHandover">Dec 2027</div>
+              </div>
+              <div class="spec-box">
+                <div class="spec-label">Design Standard</div>
+                <div class="spec-value" id="specStandard">Vastu &amp; Green</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="detail-status-row">
+              <span class="detail-badge" id="detailStatus">Pre-Launch</span>
+              <span class="detail-location-text" id="detailLocation">Kannur, Kerala</span>
+            </div>
+            <h2 class="detail-title" id="detailTitle">ORA Palm Grove Enclave</h2>
+            <p class="detail-overview" id="detailOverview"></p>
+
+            <h3 class="detail-subhead">Key Villa Features</h3>
+            <ul class="detail-features-list" id="detailFeatures"></ul>
+
+            <h3 class="detail-subhead">Community &amp; Lifestyle Amenities</h3>
+            <div class="detail-amenities" id="detailAmenities"></div>
+
+            <div class="detail-actions">
+              <button type="button" class="btn btn--abyss" id="detailEnquireBtn">
+                Request Floor Plan &amp; Pricing
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+              <a href="#upcoming" class="btn btn--outline-dark" id="backToUpcomingBtn">
+                Back to All 5 Projects
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. OUR PROCESS SECTION (IMPERIAL BLUE)
+         ========================================================= -->
+    <section class="process-section" id="process">
+      <!-- Subtle architectural blueprint watermark -->
+      <svg class="process-watermark" viewBox="0 0 240 180" fill="none" stroke="currentColor" stroke-width="1">
+        <path d="M20 160h200M40 160V60l70-35 70 35v100M110 25v135M65 80h25v25H65zM130 80h25v25h-25z"/>
+      </svg>
+
+      <div class="container">
+        <div class="split-layout">
+          <div class="split-sidebar">
+            <span class="eyebrow eyebrow--cream">Our Process</span>
+            <h2 class="section-heading section-heading--light">
+              A Seamless Journey From Vision to Reality
+            </h2>
+            <button type="button" class="btn btn--outline-light" data-open-contact>
+              How We Work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="step-badge">01</div>
+              <h3 class="step-title">Discover</h3>
+              <p class="step-desc">Understanding your family’s lifestyle, plot orientation, and villa vision.</p>
+            </div>
+
+            <div class="process-step">
+              <div class="step-badge">02</div>
+              <h3 class="step-title">Design</h3>
+              <p class="step-desc">Crafting custom villa floor plans, 3D elevations, and interior concepts.</p>
+            </div>
+
+            <div class="process-step">
+              <div class="step-badge">03</div>
+              <h3 class="step-title">Build</h3>
+              <p class="step-desc">Precision villa construction with quality materials and transparent milestones.</p>
+            </div>
+
+            <div class="process-step">
+              <div class="step-badge">04</div>
+              <h3 class="step-title">Deliver</h3>
+              <p class="step-desc">On-time key handover with fine architectural detailing in every room.</p>
+            </div>
+
+            <div class="process-step">
+              <div class="step-badge">05</div>
+              <h3 class="step-title">Beyond</h3>
+              <p class="step-desc">Dedicated structural care and post-handover support for lasting peace.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. INSIGHTS SECTION (DARK ABYSS)
+         ========================================================= -->
+    <section class="section-dark insights-section" id="insights">
+      <div class="container">
+        <div class="split-layout">
+          <div class="split-sidebar">
+            <span class="eyebrow eyebrow--cream">Insights</span>
+            <h2 class="section-heading section-heading--light">
+              Ideas. Trends. Inspiration.
+            </h2>
+            <button type="button" class="btn btn--outline-light" data-open-contact>
+              View All Articles
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+
+          <div class="insights-grid">
+            <article class="insight-card">
+              <img src="assets/images/insight-1.jpg" alt="The Future of Sustainable Villa Living">
+              <div class="insight-content">
+                <div class="insight-date">Nov 18, 2026</div>
+                <h3 class="insight-title">The Future of Sustainable Villa Living</h3>
+                <a href="#contact" class="insight-link" data-open-contact>
+                  Read More
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="insight-card">
+              <img src="assets/images/insight-2.jpg" alt="Designing Villas That Adapt to Your Family">
+              <div class="insight-content">
+                <div class="insight-date">Oct 24, 2026</div>
+                <h3 class="insight-title">Designing Villas That Adapt to Your Family</h3>
+                <a href="#contact" class="insight-link" data-open-contact>
+                  Read More
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="insight-card">
+              <img src="assets/images/insight-3.jpg" alt="Natural Materials for Tropical & Urban Villas">
+              <div class="insight-content">
+                <div class="insight-date">Oct 05, 2026</div>
+                <h3 class="insight-title">Natural Materials for Tropical &amp; Urban Villas</h3>
+                <a href="#contact" class="insight-link" data-open-contact>
+                  Read More
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       7. FOOTER & CONTACT CTA
+       ========================================================= -->
+  <footer class="site-footer" id="contact">
+    <svg class="footer-blueprint" viewBox="0 0 320 220" fill="none" stroke="currentColor" stroke-width="1">
+      <path d="M10 210h300M40 210V90l90-55 90 55v120M130 35v175M220 120h70v90h-70"/>
+      <path d="M60 120h50v35H60zM150 120h50v35h-50z"/>
+    </svg>
+
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-cta-title">Let’s Build Your Dream Villa</h2>
+          <button type="button" class="btn btn--cream" data-open-contact>
+            Start Your Villa
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="footer-col--bordered">
+          <ul class="contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M3 7l9 6 9-6"/>
+              </svg>
+              <a href="mailto:info@ora-infra.com">info@ora-infra.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+              </svg>
+              <a href="tel:+914972700576">+91 4972700576</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/>
+              </svg>
+              <a href="https://www.ora-infra.com" target="_blank" rel="noopener noreferrer">www.ora-infra.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 21s-7-5.7-7-11a7 7 0 1 1 14 0c0 5.3-7 11-7 11z"/>
+                <circle cx="12" cy="10" r="2.5"/>
+              </svg>
+              <span>Building No. PP 11/766, KK Plaza,<br>Peravoor, Kannur, Kerala, India - 670673</span>
+            </li>
+          </ul>
+
+          <div class="follow-label">Follow Us</div>
+          <div class="social-row">
+            <a href="#contact" class="social-btn" aria-label="LinkedIn">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#contact" class="social-btn" aria-label="Instagram">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            </a>
+            <a href="#contact" class="social-btn" aria-label="X">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 16M20 4L4 20"/></svg>
+            </a>
+            <a href="https://www.ora-infra.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Website">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col--bordered">
+          <div class="footer-brand-logo">
+            <img src="assets/brand/logo-primary-cream.svg" alt="ORA Infrastructure LLP">
+          </div>
+          <p class="footer-brand-desc">
+            A modern villa design and development company crafting responsible residential spaces across cities — built with architectural integrity, transparency, and utmost client satisfaction.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 ORA Infrastructure LLP (www.ora-infra.com). All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#contact">Privacy Policy</a>
+          <a href="#contact">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       VILLA DETAIL / INQUIRY MODAL FOR STATIC CLIENT DEMO
+       ========================================================= -->
+  <div class="modal-backdrop" id="infoModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="modal-eyebrow" id="modalEyebrow">ORA Infrastructure LLP</div>
+      <h3 class="modal-title" id="modalTitle">Start Your Villa</h3>
+      <p class="modal-body" id="modalBody">
+        Share your villa requirements or preferred city below and our team will get back to you promptly.
+      </p>
+      <form class="form-grid" id="inquiryForm" action="send-lead.php" method="POST">
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;">
+        <input class="form-input" type="text" name="name" placeholder="Your Full Name *" required>
+        <input class="form-input" type="email" name="email" placeholder="Email Address *" required>
+        <input class="form-input" type="tel" name="phone" placeholder="Phone / WhatsApp Number *" required>
+        <input class="form-input" type="text" name="villa_type" placeholder="Preferred City &amp; Villa Type (e.g. 4BHK Courtyard Villa, Kannur)">
+        <textarea class="form-input form-textarea" name="message" rows="3" placeholder="Plot location, budget, or brief notes (optional)"></textarea>
+        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+        <button type="submit" class="btn btn--cream" id="inquirySubmitBtn" style="justify-content: center;">
+          Request Villa Consultation
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
